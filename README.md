@@ -20,6 +20,17 @@ Implementation of **Phishing URL Detection** covering **DSA I (Strings)**, **Cyb
 - **Dataset Compatibility** ([src/dataset.py](src/dataset.py)):
   - Includes a built-in realistic 800-URL dataset (`data/phishing_urls.csv`) and directly loads **Kaggle** (`URL, Label`) or **UCI** phishing CSV files via `--data path/to/dataset.csv`.
 
+## Output Previews
+
+### Interactive Streamlit UI
+![Streamlit Phishing URL Detector](screenshots/streamlit_dashboard.png)
+
+### Phishing vs. Safe URL Feature Analysis
+![Feature Analysis Chart](screenshots/feature_analysis_chart.png)
+
+### Model Accuracy Report & CLI Predictions
+![Accuracy Report and CLI Output](screenshots/accuracy_and_cli_output.png)
+
 ## Quick Start
 ```bash
 # Run analysis, model training, accuracy report, and sample predictions
